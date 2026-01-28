@@ -1,0 +1,70 @@
+{
+  "workflow_name": "DocuSearch AI",
+  "description": "Perplexity-style PDF knowledge search application with source citations",
+  "pattern": "single_agent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Question",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "knowledge_search_agent",
+      "type": "Agent",
+      "label": "Knowledge Search Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 400, "y": 200 },
+      "agent_id": "697a4c2824d446a6625b1042",
+      "agent_name": "Knowledge Search Agent",
+      "has_knowledge_base": true,
+      "rag_id": "697a4c11b8b4bafdd041465d",
+      "rag_name": "docusearchpdfknowledgebasemabu"
+    },
+    {
+      "id": "search_response",
+      "type": "Output",
+      "label": "Answer with Citations",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "knowledge_search_agent"
+    },
+    {
+      "source": "knowledge_search_agent",
+      "target": "search_response"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "697a4c2824d446a6625b1042",
+      "name": "Knowledge Search Agent",
+      "type": "single",
+      "description": "Searches the PDF knowledge base to find relevant information and generates concise, accurate answers with specific source citations including document name and page numbers. Handles follow-up questions using conversation context.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Search button or Enter key in Chat Interface",
+      "has_knowledge_base": true,
+      "rag_id": "697a4c11b8b4bafdd041465d",
+      "rag_name": "docusearchpdfknowledgebasemabu",
+      "knowledge_base_name": "DocuSearch PDF Knowledge Base"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "697a4c11b8b4bafdd041465d",
+      "name": "DocuSearch PDF Knowledge Base",
+      "collection_name": "docusearchpdfknowledgebasemabu",
+      "description": "Vector database for storing and retrieving information from uploaded PDF documents with source tracking for citations"
+    }
+  ],
+  "created_at": "2026-01-28T00:00:00Z",
+  "updated_at": "2026-01-28T00:00:00Z"
+}

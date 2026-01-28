@@ -1,0 +1,57 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697a4c2824d446a6625b1042",
+  "agent_purpose": "research",
+  "description": "Returns answers with source citations including document name, page numbers, and text excerpts from PDF knowledge base",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "has_answer": "boolean",
+      "conversation_context": "string",
+      "error_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "sources": [],
+      "confidence": 0,
+      "has_answer": false,
+      "conversation_context": "",
+      "error_message": "No document content was provided, so I couldn't identify any compliance requirements. Please upload relevant PDFs or ensure the knowledge base contains the necessary information."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T00:16:31Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T17:50:22.494781",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "sources": [],
+      "confidence": 0,
+      "has_answer": false,
+      "conversation_context": "",
+      "error_message": "No document content was provided, so I couldn't identify any compliance requirements. Please upload relevant PDFs or ensure the knowledge base contains the necessary information."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T00:16:31Z"
+    }
+  },
+  "test_passed": true
+}

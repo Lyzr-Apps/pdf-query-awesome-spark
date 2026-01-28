@@ -1,0 +1,25 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697a4c2824d446a6625b1042",
+  "test_message": "What are the main compliance requirements mentioned in the documents?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-28T17:50:22.492582",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "sources": [],
+      "confidence": 0,
+      "has_answer": false,
+      "conversation_context": "",
+      "error_message": "No document content was provided, so I couldn't identify any compliance requirements. Please upload relevant PDFs or ensure the knowledge base contains the necessary information."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-09T00:16:31Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"\",\n    \"sources\": [],\n    \"confidence\": 0,\n    \"has_answer\": false,\n    \"conversation_context\": \"\",\n    \"error_message\": \"No document content was provided, so I couldn't identify any compliance requirements. Please upload relevant PDFs or ensure the knowledge base contains the necessary information.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-09T00:16:31Z\"\n  }\n}"
+}
